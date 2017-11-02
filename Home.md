@@ -1,2 +1,2 @@
 # Welcome to the core wiki!
-[https://wiki.madcore.ai](https://wiki.madcore.ai)
+[http://docs.madcore.ai](http://docs.madcore.ai)
